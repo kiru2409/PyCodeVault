@@ -26,8 +26,12 @@ Not provided.
 
 Python Solution:
 """
-total_item=int(input())
-item_of_each_box=int(input())
+total=int(input())
+no_of_item=int(input())
 
-no_of_needed_boxes=total_item/item_of_each_box
-print(f"{no_of_needed_boxes:.0f}")
+no=total//no_of_item
+
+if total/no_of_item != 0:
+  no=no+1
+
+print(f"{no:.0f}")

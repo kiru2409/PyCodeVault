@@ -32,4 +32,4 @@ sub3=int(input())
 max_mark=int(input())
 
 percentage=((sub1+sub2+sub3)/max_mark)*100
-print(f"{percentage:.2f}")
+print(f"{percentage:.2f}%")
